@@ -1,4 +1,4 @@
-# Toggle Switch Application
+# SDE Mini Projects for learning SDLC, Design Principles, HLD/LLD and more 
 
 This is a hobby project to share my learnings and experiments on my SDE path on full stack and system design. This project is intended to support everyone, starting from a novice to an expert(someday...)
 
